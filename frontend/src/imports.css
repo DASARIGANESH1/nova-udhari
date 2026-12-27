@@ -1,0 +1,149 @@
+.nu-section {
+  background: white;
+  color: #172e2b;
+  border: 1px solid #dfe5df;
+  border-radius: 18px;
+  padding: clamp(16px, 3vw, 30px);
+  min-width: 0;
+  overflow-wrap: anywhere;
+  margin: 18px 0;
+}
+.nu-section fieldset {
+  border: 0;
+  padding: 0;
+  min-width: 0;
+  margin: 15px 0;
+}
+.nu-section legend,
+.nu-section summary {
+  font-weight: 700;
+}
+.nu-section input:not([type="checkbox"]),
+.nu-section select {
+  width: 100%;
+  border-radius: 9px;
+  padding: 10px;
+  border: 1px solid #bdcbc5;
+  background: white;
+  font: inherit;
+  min-height: 46px;
+  min-width: 0;
+  margin: 6px 0;
+}
+.nu-section .nu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 0 14px;
+}
+.nu-section .nu-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+}
+.nu-check input {
+  width: 20px;
+  height: 20px;
+  accent-color: #005e50;
+}
+.nu-section .nu-file {
+  background: #eff8f3;
+  color: #065446;
+  display: block;
+  border-radius: 14px;
+  padding: 16px;
+  border: 1px dashed #75a192;
+  font-size: 17px;
+}
+.nu-file svg {
+  vertical-align: middle;
+  margin-right: 6px;
+}
+.nu-section .nu-file input[type="file"] {
+  display: block;
+  cursor: pointer;
+  font-size: 14px;
+  margin: 12px 0 0;
+}
+.nu-section input::file-selector-button {
+  border: 0;
+  color: white;
+  background: #005e50;
+  border-radius: 8px;
+  padding: 9px 12px;
+  margin-right: 8px;
+}
+.nu-scroll {
+  overflow: auto;
+  max-width: 100%;
+}
+.nu-section table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+}
+.nu-section td,
+.nu-section th {
+  padding: 12px 10px;
+  white-space: nowrap;
+  border-bottom: 1px solid #dfe5df;
+}
+.nu-section th {
+  background: #eff5ef;
+}
+.nu-buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 15px 0;
+}
+.nu-buttons button,
+.nu-back {
+  padding: 8px 12px;
+  min-height: 44px;
+  border-radius: 10px;
+  border: 1px solid #ccded6;
+  color: #005e50;
+  font-size: 14px;
+}
+.nu-buttons button[aria-pressed="true"] {
+  color: white;
+  background: #005e50;
+}
+.nu-section button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.nu-section details,
+.nu-bill {
+  border-top: 1px solid #dfe5df;
+  margin: 16px 0;
+  padding: 8px 0;
+}
+.nu-section summary {
+  padding: 12px 0;
+  cursor: pointer;
+}
+.nu-section .nu-red {
+  color: #983012;
+}
+.nu-line {
+  display: flex;
+  min-height: 70px;
+  text-align: left;
+  justify-content: space-between;
+  width: 100%;
+  border-bottom: 1px solid #dfe5df;
+}
+.nu-line > small {
+  margin-left: auto;
+  text-align: right;
+}
+.nu-line small {
+  text-transform: none;
+}
+.nu-back {
+  margin-bottom: 12px;
+}

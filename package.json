@@ -1,0 +1,30 @@
+{
+  "name": "nova-udhari",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm run dev -w frontend",
+    "build": "npm run build -w frontend",
+    "test": "npm run test -w backend && vitest run tests/supabase.test.ts",
+    "e2e": "playwright test",
+    "standalone": "node preview/standalone.mjs Nova_Udhari_Preview.html",
+    "supabase": "npm run supabase -w frontend",
+    "preview": "npm run build && npm run preview -w backend",
+    "build:hosted": "node scripts/hosted.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@playwright/test": "^1.66.1",
+    "@supabase/supabase-js": "^2.121.0",
+    "esbuild": "^0.28.2",
+    "otpauth": "^9.6.0",
+    "prettier": "^3.10.3",
+    "vite": "^7.3.8",
+    "vitest": "^4.1.12",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "workspaces": [
+    "frontend",
+    "backend"
+  ]
+}

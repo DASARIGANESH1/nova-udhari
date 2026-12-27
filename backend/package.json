@@ -1,0 +1,18 @@
+{
+  "private": true,
+  "type": "module",
+  "name": "@nova/backend",
+  "scripts": {
+    "dev": "node server.mjs --watch",
+    "preview": "node server.mjs",
+    "test": "vitest run --maxWorkers=1"
+  },
+  "dependencies": {
+    "otpauth": "^9.6.0",
+    "@electric-sql/pglite": "^0.6.4",
+    "vite": "^7.3.8",
+    "vitest": "^4.1.12",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
+    "@supabase/supabase-js": "^2.121.0"
+  }
+}

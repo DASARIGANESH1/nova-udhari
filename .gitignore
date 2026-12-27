@@ -1,0 +1,25 @@
+node_modules/
+dist/
+.env*
+!.env.example
+*.log
+test-results/
+playwright-report/
+upload/
+.codex/
+backend/supabase/.temp/
+backend/supabase/.branches/
+.local/
+Nova_Udhari_Preview.html
+tests/live/.bin/
+
+# Local operator files
+*.pem
+*.key
+*.p12
+*.dump
+*.gpg
+*.backup
+*.local
+.aws/
+private/

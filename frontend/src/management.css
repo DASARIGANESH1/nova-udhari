@@ -1,0 +1,152 @@
+.workspaceNav {
+  display: flex;
+  gap: 5px;
+  margin: 18px 0 22px;
+  flex-wrap: wrap;
+  background: white;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+.workspaceNav button {
+  font-size: 14px;
+  flex: auto;
+  padding: 11px 8px;
+  min-height: 44px;
+  border-radius: 11px;
+}
+.workspaceNav button[aria-current="page"] {
+  background: var(--teal);
+  color: white;
+}
+.mg article {
+  background: white;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  margin: 14px 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.mg h3 {
+  margin: 0 0 12px;
+}
+.mg p,
+.mg small {
+  display: block;
+  color: var(--muted);
+  margin: 5px 0;
+  font-size: 14px;
+}
+.mg .metrics,
+.mgPair {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 15px 0;
+}
+.mgPair {
+  grid-template-columns: repeat(2, 1fr);
+}
+.metrics article,
+.mgPair article {
+  margin: 0;
+}
+.metrics strong {
+  font-size: clamp(20px, 2.4vw, 27px);
+  letter-spacing: -0.04em;
+}
+.mgRow,
+.mgTitle,
+.bucket {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.bucket,
+.mgRow {
+  font-size: 14px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line);
+}
+.bucket progress {
+  width: 100%;
+  height: 9px;
+  accent-color: var(--teal);
+}
+.mg button {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px 14px;
+  min-height: 44px;
+  margin: 5px 0;
+}
+.mg label {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 12px 0;
+}
+.mg input,
+.mg select,
+.mg textarea {
+  display: block;
+  background: white;
+  color: inherit;
+  min-height: 45px;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd7ce;
+  border-radius: 10px;
+  font: inherit;
+  font-weight: 400;
+}
+.mg .confirmBox {
+  color: #a13328;
+}
+.auditList {
+  max-height: 400px;
+  overflow: auto;
+}
+@media (max-width: 720px) {
+  .workspaceNav button {
+    font-size: 13px;
+    padding: 9px 5px;
+    gap: 4px;
+    flex: 1 0 21%;
+    flex-direction: column;
+  }
+  .workspaceNav {
+    gap: 2px;
+  }
+  .mg .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .mg article {
+    padding: 13px;
+  }
+  .mgPair {
+    grid-template-columns: 1fr;
+  }
+}
+@media print {
+  header,
+  .workspaceNav,
+  .hero,
+  .mg button,
+  [role="status"] {
+    display: none !important;
+  }
+  .mg article {
+    break-inside: avoid;
+  }
+  body {
+    background: white;
+  }
+  .wrap {
+    width: 100%;
+  }
+}
