@@ -1,5 +1,5 @@
 import { useState } from "react";
-import * as XLSX from "xlsx";
+import * as XLSX from "./vendor/sheetjs/xlsx.mjs";
 import { FileSpreadsheet, Download } from "lucide-react";
 import type { Props } from "./workspace";
 import "./imports.css";
